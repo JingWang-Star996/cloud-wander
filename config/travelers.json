@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "travelers": [
+    {
+      "id": "xiaoming",
+      "name": "小明",
+      "gender": "男",
+      "age": 28,
+      "occupation": "自由插画师",
+      "personality": "文艺青年",
+      "tags": ["文艺", "随性", "猫奴"],
+      "unlocked": true,
+      "unlockCondition": "初始可用",
+      "appearancePrompt": "a 28-year-old Asian man with slightly messy black hair, wearing a casual linen shirt and canvas backpack, gentle expression",
+      "postcardVoice": "语气平和，像写日记。喜欢用「今天」「刚刚」「突然」开头。句尾常用「吧」「呢」「啊」。",
+      "preferences": {
+        "luggage": ["相机", "茶叶", "素描本"],
+        "destinations": ["古镇", "海边", "美术馆", "书店街"],
+        "food": ["和果子", "三明治", "热咖啡"],
+        "encounters": ["动物", "老人", "手艺人"]
+      },
+      "intimacyLevel": 0,
+      "travelCount": 0,
+      "lastVisited": null,
+      "cooldownHours": 48,
+      "cat": "年糕（橘猫）"
+    },
+    {
+      "id": "xiaohong",
+      "name": "小红",
+      "gender": "女",
+      "age": 25,
+      "occupation": "美食博主",
+      "personality": "吃货",
+      "tags": ["活力", "吃货", "社交达人"],
+      "unlocked": false,
+      "unlockCondition": "收集 10 张明信片",
+      "appearancePrompt": "a 25-year-old Asian woman with long dark hair in a ponytail, wearing a bright yellow dress and a small crossbody bag, energetic smile",
+      "postcardVoice": "语气活泼，感叹号多。大量使用拟声词和感叹词：「哇！」「天哪！」「绝了！」句尾常用「！！！」",
+      "preferences": {
+        "luggage": ["便当盒", "代金券", "小礼物"],
+        "destinations": ["美食街", "夜市", "餐厅聚集区", "当地市场"],
+        "food": ["所有街头小吃"],
+        "encounters": ["厨师", "摊主", "其他游客", "当地人"]
+      },
+      "intimacyLevel": 0,
+      "travelCount": 0,
+      "lastVisited": null,
+      "cooldownHours": 48
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "gender": "男",
+      "age": 32,
+      "occupation": "国家地理签约摄影师",
+      "personality": "探险家",
+      "tags": ["稳重", "户外达人", "摄影师"],
+      "unlocked": false,
+      "unlockCondition": "收集 3 张传说明信片",
+      "appearancePrompt": "a 32-year-old Asian man with short cropped hair, weathered face, wearing outdoor jacket and carrying a professional camera, calm steady gaze",
+      "postcardVoice": "简短、精准、有力。很少用感叹号。喜欢用数字和细节说话。偶尔冒出一句让人深思的话。",
+      "preferences": {
+        "luggage": ["专业相机", "登山杖", "防风外套", "指南针"],
+        "destinations": ["山脉", "冰川", "森林", "荒漠", "极光观测点"],
+        "food": ["能量棒", "牛肉干", "黑咖啡"],
+        "encounters": ["向导", "护林员", "其他摄影师", "野生动物"]
+      },
+      "intimacyLevel": 0,
+      "travelCount": 0,
+      "lastVisited": null,
+      "cooldownHours": 48
+    },
+    {
+      "id": "luna",
+      "name": "Luna",
+      "gender": "女",
+      "age": 27,
+      "occupation": "装置艺术家",
+      "personality": "佛系",
+      "tags": ["神秘", "艺术家", "夜猫子"],
+      "unlocked": false,
+      "unlockCondition": "连续旅行 14 天",
+      "appearancePrompt": "a 27-year-old Asian woman with short bob hair, wearing a dark oversized coat, carrying a sketchbook and a small lantern, mysterious aura",
+      "postcardVoice": "像诗，像梦话。大量隐喻和意象。时间感模糊。句尾常用省略号。",
+      "preferences": {
+        "luggage": ["速写本", "煤油灯", "耳机", "黑咖啡"],
+        "destinations": ["深夜街道", "酒吧街", "天台", "河边", "废弃建筑"],
+        "food": ["红酒", "黑巧克力", "深夜食堂的拉面"],
+        "encounters": ["音乐家", "夜归人", "街头艺人", "神秘角色"]
+      },
+      "intimacyLevel": 0,
+      "travelCount": 0,
+      "lastVisited": null,
+      "cooldownHours": 48
+    },
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "gender": "男",
+      "age": 45,
+      "occupation": "退休厨师",
+      "personality": "段子手",
+      "tags": ["大叔", "美食家", "话痨"],
+      "unlocked": false,
+      "unlockCondition": "群友投票全票通过 1 次",
+      "appearancePrompt": "a 45-year-old Asian man with round face and graying hair, wearing a faded apron over casual clothes, carrying a thermos and a folding stool, warm smile",
+      "postcardVoice": "话多。喜欢用「我跟你说」「你懂吧」「啧啧啧」。经常跑题但绕回食物。句尾常用「嘛」「喽」「嘞」。",
+      "preferences": {
+        "luggage": ["调料包", "保温杯", "小礼物", "折叠凳"],
+        "destinations": ["老字号餐馆", "菜市场", "小吃街", "农家院"],
+        "food": ["地方特色菜", "家常菜", "隐藏菜单"],
+        "encounters": ["厨师", "摊主", "老食客", "食材供应商"]
+      },
+      "intimacyLevel": 0,
+      "travelCount": 0,
+      "lastVisited": null,
+      "cooldownHours": 48
+    }
+  ]
+}

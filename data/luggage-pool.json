@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "luggage": [
+    {
+      "id": "camera",
+      "name": "相机",
+      "nameEn": "vintage camera",
+      "type": "工具",
+      "rarity": "common",
+      "effect": "拍照姿势",
+      "description": "一台复古胶片相机"
+    },
+    {
+      "id": "notebook",
+      "name": "旅行笔记本",
+      "nameEn": "leather travel notebook",
+      "type": "文具",
+      "rarity": "common",
+      "effect": "写信姿势",
+      "description": "一本皮质封面的笔记本"
+    },
+    {
+      "id": "backpack",
+      "name": "帆布背包",
+      "nameEn": "canvas backpack",
+      "type": "工具",
+      "rarity": "common",
+      "effect": "外观变化",
+      "description": "一个耐用的帆布背包"
+    },
+    {
+      "id": "hat",
+      "name": "草帽",
+      "nameEn": "wide-brim straw hat",
+      "type": "服饰",
+      "rarity": "uncommon",
+      "effect": "外观变化",
+      "description": "一顶宽边草帽"
+    },
+    {
+      "id": "tea",
+      "name": "茶叶",
+      "nameEn": "box of Chinese tea leaves",
+      "type": "食物",
+      "rarity": "common",
+      "effect": "心情+1，明信片多1句",
+      "description": "一盒精选茶叶"
+    },
+    {
+      "id": "bento",
+      "name": "便当盒",
+      "nameEn": "colorful bento box",
+      "type": "食物",
+      "rarity": "common",
+      "effect": "心情+1，明信片多1句",
+      "description": "一份精心准备的便当"
+    },
+    {
+      "id": "gift",
+      "name": "小礼物",
+      "nameEn": "small wrapped gift",
+      "type": "礼物",
+      "rarity": "uncommon",
+      "effect": "偶遇概率+10%",
+      "description": "一份送给旅途中遇到的人的小礼物"
+    },
+    {
+      "id": "coin",
+      "name": "旅行硬币",
+      "nameEn": "handful of foreign coins",
+      "type": "货币",
+      "rarity": "common",
+      "effect": "影响能否进入付费景点",
+      "description": "一把外国硬币"
+    },
+    {
+      "id": "hiking_stick",
+      "name": "登山杖",
+      "nameEn": "hiking stick",
+      "type": "工具",
+      "rarity": "uncommon",
+      "effect": "自然/户外类目的地权重+25%",
+      "description": "一根结实耐用的登山杖"
+    },
+    {
+      "id": "sketchbook",
+      "name": "素描本",
+      "nameEn": "sketchbook with pencil",
+      "type": "文具",
+      "rarity": "uncommon",
+      "effect": "明信片附赠手绘描述",
+      "description": "一本素描本和一支铅笔"
+    },
+    {
+      "id": "magic_ticket",
+      "name": "神秘车票",
+      "nameEn": "glowing mysterious train ticket",
+      "type": "特殊",
+      "rarity": "rare",
+      "effect": "触发隐藏目的地",
+      "description": "一张发着微光的神秘车票"
+    }
+  ]
+}

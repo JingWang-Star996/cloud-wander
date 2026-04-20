@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "settings": {
+    "projectName": "云游 — 赛博旅行青蛙",
+    "projectVersion": "v0.1.0-mvp",
+    "lastUpdated": "2026-04-18"
+  },
+  "schedule": {
+    "defaultTimes": ["09:00", "14:00", "20:00"],
+    "tripsPerDay": 1,
+    "travelDurationMin": 60,
+    "travelDurationMax": 120,
+    "timezone": "Asia/Shanghai",
+    "cronExpression": "0 10 * * *"
+  },
+  "trigger": {
+    "mentionKeywords": ["出发", "去旅行", "旅行", "travel", "寄明信片"],
+    "cooldownHours": 4
+  },
+  "image": {
+    "defaultModel": "5.0",
+    "fallbackModel": "4.5",
+    "aspectRatio": "9:16",
+    "resolution": "2k",
+    "pollIntervalSeconds": 60,
+    "pollTimeoutSeconds": 180,
+    "maxRetries": 2,
+    "retryIntervalSeconds": 30
+  },
+  "postcard": {
+    "minSentences": 3,
+    "maxSentences": 5,
+    "idFormat": "#YYYYMMDD-NNN"
+  },
+  "encounter": {
+    "baseProbability": 0.15,
+    "giftBonusPerItem": 0.10,
+    "giftBonusMax": 0.30,
+    "highIntimacyBonus": 0.10,
+    "popularDestinationBonus": 0.05
+  },
+  "vote": {
+    "minActiveUsers": 3,
+    "maxPerWeek": 1,
+    "routeVoteWindowMinutes": 5
+  },
+  "luggage": {
+    "defaultSlots": 4,
+    "maxSlots": 8,
+    "intimacyPerExtraSlot": 50
+  },
+  "rarity": {
+    "common": 0.70,
+    "rare": 0.20,
+    "epic": 0.08,
+    "legendary": 0.02
+  }
+}

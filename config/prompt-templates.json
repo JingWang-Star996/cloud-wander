@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "templates": {
+    "base": "{character_desc}, {scene_desc}, {action}, {luggage_desc}, {style_params}",
+    "styleModifiers": {
+      "写实": "photorealistic style, DSLR photography, natural lighting, documentary style",
+      "插画风": "digital illustration style, soft colors, anime-inspired, gentle tones",
+      "水彩": "watercolor painting style, soft brush strokes, artistic, pastel tones",
+      "胶片": "film photography style, grainy texture, warm tones, analog camera aesthetic",
+      "像素": "pixel art style, retro game aesthetic, 16-bit, nostalgic"
+    },
+    "actions": [
+      "standing and looking at the view",
+      "taking a photo with a camera",
+      "sitting on a bench writing a postcard",
+      "walking along the path",
+      "pointing at something interesting",
+      "enjoying a cup of coffee",
+      "reading a map thoughtfully"
+    ],
+    "weatherModifiers": {
+      "晴天": "bright sunny day, clear blue sky, golden hour lighting",
+      "阴天": "overcast sky, soft diffused light, moody atmosphere",
+      "雨天": "light rain, wet streets reflecting lights, umbrella in hand",
+      "黄昏": "golden sunset, warm orange glow, long shadows",
+      "夜晚": "night scene, warm street lights, starry sky"
+    },
+    "techParams": "9:16 aspect ratio, high quality, detailed",
+    "safetyPrefix": "realistic travel photography, "
+  }
+}
